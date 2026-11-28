@@ -17,9 +17,6 @@
 	"files": [
 		"dist"
 	],
-	"engines": {
-		"node": ">=20.19.0"
-	},
 	"keywords": [
 		"chordpro",
 		"chordproject",

@@ -20,8 +20,9 @@ the search panel.
 
 ### Requirements
 
-- Node.js 20.19.0 or newer for development and builds.
-- `@chordproject/parser` version 1 or newer is a peer dependency and must be installed by the consuming application.
+- A browser environment (the editor is built on CodeMirror 6 and has no Node.js-specific runtime code).
+- `@chordproject/parser` version 1 or newer (`^1.0.0`) is a peer dependency and must be installed by the consuming application, so the editor and the host share a single parser instance.
+- Developing and building this repository requires Node.js 20.19.0 or newer.
 
 ```sh
 $ npm i @chordproject/editor
